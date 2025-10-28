@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <litle>profil saya-zulfa</litle>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <img src"foto profil.jpg" alt="foto profil saya">
+    <h1>zulfa maulidiah</h1>
+    <p>siswa tang tertarik dengan teknologi dan desain. selamat datang di website
+      <a href="https://www.instagram.com/zulldoanggg">kunjungi instagram saya</a>
+  </body>
+</html>
